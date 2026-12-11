@@ -73,12 +73,40 @@ button:hover {
     text-align: center;
 }
 
+#about {
+    background-color: white;
+    margin: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px gray;
+}
+#about h2 {
+    color: darkblue;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+#features h2 {
+    color: darkblue;
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
 /* Feature cards */
 .features-container {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
     gap: 25px;
+}
+.features-container h3 {
+    color: darkblue;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.features-container p {
+    color: #555;
+    font-size: 16px;
+    line-height: 1.5;
 }
 
 .features-container > div {
