@@ -37,6 +37,12 @@ button {
     border-radius: 5px;
     cursor: pointer;
 }
+button:hover {
+    background-color: darkorange;
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+
 
 /* Homepage */
 #home {
@@ -46,6 +52,19 @@ button {
     padding: 60px 25px;
     border-radius: 10px;
     box-shadow: 0 2px 8px gray;
+}
+#home h1 {
+    color: darkblue;
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+#home p {
+    color: #555;
+    font-size: 18px;
+    line-height: 1.6;
+    max-width: 700px;
+    margin: 0 auto 25px;
 }
 
 /* Other sections */
